@@ -1,1 +1,2 @@
-content
+ - Extends DestructibleObj, also contains:
+    - tile: Tile
