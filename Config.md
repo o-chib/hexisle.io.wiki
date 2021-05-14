@@ -1,5 +1,6 @@
 config.ts
 * Config sets the configurations for Phaser3.
 * It sets different settings for game, like width and height of the game window.
+* Boot scene is the first scene specified in the list, and hence is the first scene Phaser3 starts and renders on screen.
 * "scene" attribute in config loads scene into the game but doesn't start them.
 * "dom" attribute is set to "createContainer: true" so we can parse HTML form in Phaser3.
