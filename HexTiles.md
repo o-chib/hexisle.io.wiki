@@ -1,3 +1,4 @@
+hextiles.ts
  - HexTiles contain the backend representation of the game arena, meaning each tile, map generation, chunk/camp generation, and boundary generation.
  - The tile map is represented in offset odd-q coordinates.
      - Coordinates are represented as q and r, for column and row respectively.
