@@ -1,3 +1,5 @@
+campfire.ts
+
  - Extends IndestructibleObj, also contains:
      - territoryPoints: OffsetPoint[]
      - captureProgress: number (0 means no progress)
