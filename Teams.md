@@ -1,1 +1,8 @@
-content
+ - Contains and gives functionality for teams, and team interaction goes through here.
+     - Initialization, adding/removing players, getting base/respawn coordinates, getting number of captured camps per team.
+ - A Team has:
+     - Players IDs
+     - PlayerCount
+     - baseCoord
+     - respawnCoords
+     - numCapturedCamps
