@@ -7,3 +7,15 @@ hextiles.ts
 	https://www.redblobgames.com/grids/hexagons/
  - The tilemap has variable generation, being able to change map size, hex-size, hex radius around camps, etc.
      - when changing the hex size or hex radius around camps, new chunk assets must be made to conform to the new sizes.
+     - Often used utility functions
+         - cartesianToOffset:
+             - Given a cartesian x and y point, returns the associated hex coordinate.
+         - offsetToCartesian:
+             - Given an offset q and r coordinate, returns the associated cartesian point.
+         - getHexRingPoints:
+             - Takes in a tile, returns all tiles in a hex-ring at a specified radius around the center tile (similar to a hex-perimeter).
+         - getHexRadiusPoints:
+             - Takes in a tile, returns all tiles in a hex at a specified radius around the center tile (similar to a hex-area).
+         - checkIfValidHex:
+             - Checks if an offset coordinate is on the map (ensures there are no indexing errors with the tilemap).
+
