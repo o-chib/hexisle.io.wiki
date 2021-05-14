@@ -1,3 +1,5 @@
+ - quadtree.ts
+
  - An 8-depth 4-way tree that’s split into four even quadrants as the depth increases.
  - Collision objects are placed into the quadtree nodes, each collision object containing the rectangular box bounds and a reference to the object it is holding (the player, bullet, etc.).
  - Quadtree nodes have bounding boxes and a list of collision objects that are placed in them.
