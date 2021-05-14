@@ -16,7 +16,7 @@
     - [Game Collection](https://github.com/o-chib/teamIO-project/wiki/Game-Collection)
     - [ID Generator](https://github.com/o-chib/teamIO-project/wiki/ID-Generator)
     - [Map Resources](https://github.com/o-chib/teamIO-project/wiki/Map-Resources)
-    - [Passive Resources](https://github.com/o-chib/teamIO-project/wiki/Passive-Resources)
+    - [Passive Income](https://github.com/o-chib/teamIO-project/wiki/Passive-Income)
     - [Collision](https://github.com/o-chib/teamIO-project/wiki/Collision)
     - [Quadtree](https://github.com/o-chib/teamIO-project/wiki/Quadtree)
 - [Shared](https://github.com/o-chib/teamIO-project/wiki/Shared)
