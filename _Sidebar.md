@@ -1,0 +1,24 @@
+- Client-Side
+    - Scenes
+- Server-Side
+    - Server
+    - Game
+    - Game Collection
+    - ID Generator
+    - Map Resources
+    - Passive Resources
+    - Collision
+    - Quadtree
+- Shared
+    - Hextiles
+    - Teams
+    - Game Object Classes
+        - IndestructibleObj
+        - DestructibleObj
+        - Player
+        - Bullet
+        - Base
+        - Wall
+        - Turret
+        - Campfire
+        - Territory
