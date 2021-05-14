@@ -1,3 +1,3 @@
  - Extends IndestructibleObj, also contains:
     - hp
- - Includes a isAlive() function.
+ - Includes an isAlive() function.
