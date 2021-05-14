@@ -1,3 +1,5 @@
+teams.ts
+
  - Contains and gives functionality for teams, and team interaction goes through here:
      - Initialization
      - Adding/removing players
