@@ -1,6 +1,6 @@
 collision.ts
 
- - All collisions are based on a quadtree structure.
+ - All collisions are based on a [quadtree](https://github.com/o-chib/teamIO-project/wiki/Quadtree) structure.
  - Although collisions in the quadtree are rectangle-based, game collisions are circular based.
  - Various collisions checks done per game update:
      - Campfire - Player Collisions:
