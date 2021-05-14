@@ -1,1 +1,1 @@
-Fill in here
+This side of the code will be bundled up using webpack and then placed as `game.js` within the `public` folder. This is what will be sent to all players connecting to the game.
