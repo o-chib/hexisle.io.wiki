@@ -14,8 +14,10 @@ hextiles.ts
              - Given an offset q and r coordinate, returns the associated cartesian point.
          - getHexRingPoints:
              - Takes in a tile, returns all tiles in a hex-ring at a specified radius around the center tile (similar to a hex-perimeter).
+![](C:\Users\AjayB\Desktop\hexRing.png)
          - getHexRadiusPoints:
              - Takes in a tile, returns all tiles in a hex at a specified radius around the center tile (similar to a hex-area).
+
          - checkIfValidHex:
              - Checks if an offset coordinate is on the map (ensures there are no indexing errors with the tilemap).
 
