@@ -1,1 +1,1 @@
-content
+ - Game objects are all visible objects that a player can see (players, bullets, camps, etc.) are all extended from two classes, either an indestructibleObj, or destructibleObj.
