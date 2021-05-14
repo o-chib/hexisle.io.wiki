@@ -1,3 +1,5 @@
+collision.ts
+
  - All collisions are based on a quadtree structure.
  - Although collisions in the quadtree are rectangle-based, game collisions are circular based.
  - Various collisions checks done per game update:
