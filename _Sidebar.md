@@ -32,5 +32,6 @@
         - [Turret](https://github.com/o-chib/teamIO-project/wiki/Turret)
         - [Campfire](https://github.com/o-chib/teamIO-project/wiki/Campfire)
         - [Territory](https://github.com/o-chib/teamIO-project/wiki/Territory)
+        - [Resource](https://github.com/o-chib/teamIO-project/wiki/Resource)
     - [State](https://github.com/o-chib/teamIO-project/wiki/State)
     - [Constants](https://github.com/o-chib/teamIO-project/wiki/Constants)
