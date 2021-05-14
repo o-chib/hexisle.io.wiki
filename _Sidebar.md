@@ -11,24 +11,24 @@
     - [Config](https://github.com/o-chib/teamIO-project/wiki/Config)
     - [Main](https://github.com/o-chib/teamIO-project/wiki/Main)
 - [Server-Side](https://github.com/o-chib/teamIO-project/wiki/Server-Side)
-    - Server
-    - Game
-    - Game Collection
-    - ID Generator
-    - Map Resources
-    - Passive Resources
-    - Collision
-    - Quadtree
+    - [Server](https://github.com/o-chib/teamIO-project/wiki/Server)
+    - [Game](https://github.com/o-chib/teamIO-project/wiki/Game)
+    - [Game Collection](https://github.com/o-chib/teamIO-project/wiki/Game Collection)
+    - ID Generator[](https://github.com/o-chib/teamIO-project/wiki/)
+    - Map Resources[](https://github.com/o-chib/teamIO-project/wiki/)
+    - Passive Resources[](https://github.com/o-chib/teamIO-project/wiki/)
+    - Collision[](https://github.com/o-chib/teamIO-project/wiki/)
+    - Quadtree[](https://github.com/o-chib/teamIO-project/wiki/)
 - [Shared](https://github.com/o-chib/teamIO-project/wiki/Shared)
-    - Hextiles
-    - Teams
-    - Game Object Classes
-        - IndestructibleObj
-        - DestructibleObj
-        - Player
-        - Bullet
-        - Base
-        - Wall
-        - Turret
-        - Campfire
-        - Territory
+    - Hextiles[](https://github.com/o-chib/teamIO-project/wiki/)
+    - Teams[](https://github.com/o-chib/teamIO-project/wiki/)
+    - Game Object Classes[](https://github.com/o-chib/teamIO-project/wiki/)
+        - IndestructibleObj[](https://github.com/o-chib/teamIO-project/wiki/)
+        - DestructibleObj[](https://github.com/o-chib/teamIO-project/wiki/)
+        - Player[](https://github.com/o-chib/teamIO-project/wiki/)
+        - Bullet[](https://github.com/o-chib/teamIO-project/wiki/)
+        - Base[](https://github.com/o-chib/teamIO-project/wiki/)
+        - Wall[](https://github.com/o-chib/teamIO-project/wiki/)
+        - [Turret](https://github.com/o-chib/teamIO-project/wiki/Turret)
+        - [Campfire](https://github.com/o-chib/teamIO-project/wiki/Campfire)
+        - [Territory](https://github.com/o-chib/teamIO-project/wiki/Territory)
