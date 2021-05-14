@@ -1,0 +1,1 @@
+Shared code between the server-side and the client-side.
