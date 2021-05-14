@@ -1,3 +1,5 @@
+player.ts
+
  - Extends DestructibleObj, also contains:
      - socket: SocketIOClient.Socket
      - name: string
