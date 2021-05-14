@@ -1,7 +1,16 @@
 [Home](https://github.com/o-chib/teamIO-project/wiki)
-- Client-Side
-    - Scenes
-- Server-Side
+- [Client-Side](https://github.com/o-chib/teamIO-project/wiki/Client-Side)
+    - [Scenes](https://github.com/o-chib/teamIO-project/wiki/Scenes)
+        - [Boot](https://github.com/o-chib/teamIO-project/wiki/Boot)
+        - [Preloader](https://github.com/o-chib/teamIO-project/wiki/Preloader)
+        - [Main Menu](https://github.com/o-chib/teamIO-project/wiki/Main-Menu)
+        - [Main Scene](https://github.com/o-chib/teamIO-project/wiki/Main-Scene)
+        - [HUD Scene](https://github.com/o-chib/teamIO-project/wiki/HUD-Scene)
+        - [Game Over](https://github.com/o-chib/teamIO-project/wiki/Game-Over)
+        - [Utilities](https://github.com/o-chib/teamIO-project/wiki/Utilities)
+    - [Config](https://github.com/o-chib/teamIO-project/wiki/Config)
+    - [Main](https://github.com/o-chib/teamIO-project/wiki/Main)
+- [Server-Side](https://github.com/o-chib/teamIO-project/wiki/Server-Side)
     - Server
     - Game
     - Game Collection
@@ -10,7 +19,7 @@
     - Passive Resources
     - Collision
     - Quadtree
-- Shared
+- [Shared](https://github.com/o-chib/teamIO-project/wiki/Shared)
     - Hextiles
     - Teams
     - Game Object Classes
