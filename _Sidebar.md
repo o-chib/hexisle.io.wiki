@@ -1,4 +1,4 @@
-[Home](https://github.com/o-chib/teamIO-project/wiki)
+- [Home](https://github.com/o-chib/teamIO-project/wiki)
 - [Client-Side](https://github.com/o-chib/teamIO-project/wiki/Client-Side)
     - [Scenes](https://github.com/o-chib/teamIO-project/wiki/Scenes)
         - [Boot](https://github.com/o-chib/teamIO-project/wiki/Boot)
