@@ -4,7 +4,7 @@ collision.ts
  - Although collisions in the quadtree are rectangle-based, game collisions are circular based.
  - Various collisions checks done per game update:
      - Campfire - Player Collisions:
- - Each campfire is checked for players colliding with it and capture progress is set accordingly.
+         - Each campfire is checked for players colliding with it and capture progress is set accordingly.
      - Bullet Collisions:
          - A bullet is checked for collisions with enemy structures/players.
      - Object - Structure Collision:
