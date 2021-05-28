@@ -8,7 +8,7 @@ collision.ts
      - Bullet Collisions:
          - A bullet is checked for collisions with enemy structures/players.
      - Update Player Position:
-         - When a player moves, this checks whether a player collides with any structure. If the player does, it stops the player, if not, it will move the player and also have player get any resources it collided with in the new position.
+         - When a player moves, this checks whether a player collides with any structure. If the player does, it stops the player, if not, it will move the player and also have the player get any resources it collided with in the new position.
      - Object - Player Collision:
          - Checks whether an object collides with any player, returns a boolean. Used to give permission to build a structure in a certain tile.
      - Finding Direction of Closest Enemy:
