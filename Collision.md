@@ -7,8 +7,8 @@ collision.ts
          - Each campfire is checked for players colliding with it and capture progress is set accordingly.
      - Bullet Collisions:
          - A bullet is checked for collisions with enemy structures/players.
-     - Object - Structure Collision:
-         - Checks whether a player collides with any solid wall/structure, returns a boolean. Used to give permission to the player to move to a certain position.
+     - Update Player Position:
+         - When a player moves, this checks whether a player collides with any structure. If the player does, it stops the player, if not, it will move the player and also have player get any resources it collided with in the new position.
      - Object - Player Collision:
          - Checks whether an object collides with any player, returns a boolean. Used to give permission to build a structure in a certain tile.
      - Finding Direction of Closest Enemy:
