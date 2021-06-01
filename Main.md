@@ -1,2 +1,1 @@
-main.ts
-* When the game.html window is loaded, this file uses config.ts to start a Phaser3 game.
+`main.ts` is the entry-point of the client-side code. When the game window is loaded, this file uses config.ts to start a new Phaser3 game that will hold and run all the client-side game scenes.
