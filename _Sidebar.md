@@ -12,7 +12,6 @@
         - [Client Territory](https://github.com/o-chib/teamIO-project/wiki/Client-Territory)
         - [Client Turret](https://github.com/o-chib/teamIO-project/wiki/Client-Turret)
         - [Client Wall](https://github.com/o-chib/teamIO-project/wiki/Client-Wall)
-
     - [Scenes](https://github.com/o-chib/teamIO-project/wiki/Scenes)
         - [Boot](https://github.com/o-chib/teamIO-project/wiki/Boot)
         - [Preloader](https://github.com/o-chib/teamIO-project/wiki/Preloader)
@@ -28,7 +27,6 @@
     - [iPoolObject](https://github.com/o-chib/teamIO-project/wiki/iPoolObject)
     - [Object Pool](https://github.com/o-chib/teamIO-project/wiki/Object-Pool)
     - [Main](https://github.com/o-chib/teamIO-project/wiki/Main)
-
 - [Server-Side](https://github.com/o-chib/teamIO-project/wiki/Server-Side)
     - [Server](https://github.com/o-chib/teamIO-project/wiki/Server)
     - [Game](https://github.com/o-chib/teamIO-project/wiki/Game)
