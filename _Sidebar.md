@@ -4,7 +4,7 @@
         - [Client Base](https://github.com/o-chib/teamIO-project/wiki/Client-Base)
         - [Client Bullet](https://github.com/o-chib/teamIO-project/wiki/Client-Bullet)
         - [Client Campfire](https://github.com/o-chib/teamIO-project/wiki/Client-Campfire)
-        - [Client Game Objects](https://github.com/o-chib/teamIO-project/wiki/Client-Game-Objects)
+        - [Client Game Object](https://github.com/o-chib/teamIO-project/wiki/Client-Game-Object)
         - [Client Game Object Container](https://github.com/o-chib/teamIO-project/wiki/Client-Game-Object-Container)
         - [Client Player](https://github.com/o-chib/teamIO-project/wiki/Client-Player)
         - [Client Resource](https://github.com/o-chib/teamIO-project/wiki/Client-Resource)
@@ -12,6 +12,7 @@
         - [Client Territory](https://github.com/o-chib/teamIO-project/wiki/Client-Territory)
         - [Client Turret](https://github.com/o-chib/teamIO-project/wiki/Client-Turret)
         - [Client Wall](https://github.com/o-chib/teamIO-project/wiki/Client-Wall)
+
     - [Scenes](https://github.com/o-chib/teamIO-project/wiki/Scenes)
         - [Boot](https://github.com/o-chib/teamIO-project/wiki/Boot)
         - [Preloader](https://github.com/o-chib/teamIO-project/wiki/Preloader)
@@ -25,7 +26,10 @@
         - [Progress Bar](https://github.com/o-chib/teamIO-project/wiki/Progress-Bar)
 
     - [Config](https://github.com/o-chib/teamIO-project/wiki/Config)
+    - [iPoolObject](https://github.com/o-chib/teamIO-project/wiki/iPoolObject)
+    - [Object Pool](https://github.com/o-chib/teamIO-project/wiki/Object-Pool)
     - [Main](https://github.com/o-chib/teamIO-project/wiki/Main)
+
 - [Server-Side](https://github.com/o-chib/teamIO-project/wiki/Server-Side)
     - [Server](https://github.com/o-chib/teamIO-project/wiki/Server)
     - [Game](https://github.com/o-chib/teamIO-project/wiki/Game)
