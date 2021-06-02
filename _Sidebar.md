@@ -40,7 +40,7 @@
     - [Quadtree](https://github.com/o-chib/teamIO-project/wiki/Quadtree)
     - [Teams](https://github.com/o-chib/teamIO-project/wiki/Teams)
     - [Hextiles](https://github.com/o-chib/teamIO-project/wiki/Hextiles)
-    - [Server Objects](https://github.com/o-chib/teamIO-project/wiki/Server Objects)
+    - [Server Objects](https://github.com/o-chib/teamIO-project/wiki/Server-Objects)
         - [IndestructibleObj](https://github.com/o-chib/teamIO-project/wiki/IndestructibleObj)
           - [Campfire](https://github.com/o-chib/teamIO-project/wiki/Campfire)
           - [Territory](https://github.com/o-chib/teamIO-project/wiki/Territory)
