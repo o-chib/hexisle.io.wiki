@@ -47,7 +47,7 @@
     - [Campfire](https://github.com/o-chib/teamIO-project/wiki/Campfire)
     - [Territory](https://github.com/o-chib/teamIO-project/wiki/Territory)
     - [Resource](https://github.com/o-chib/teamIO-project/wiki/Resource)
-      - [DestructibleObj](https://github.com/o-chib/teamIO-project/wiki/DestructibleObj)
+    - [DestructibleObj](https://github.com/o-chib/teamIO-project/wiki/DestructibleObj)
       - [Player](https://github.com/o-chib/teamIO-project/wiki/Player)
       - [Structure](https://github.com/o-chib/teamIO-project/wiki/Structure)
         - [Base](https://github.com/o-chib/teamIO-project/wiki/Base)
