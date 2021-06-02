@@ -1,0 +1,1 @@
+This folder contains the game object pool class definition and client-side update functions for the sprite information for every type of game object.
