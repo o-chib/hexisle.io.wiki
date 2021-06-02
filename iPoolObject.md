@@ -1,0 +1,1 @@
+Contains an interface for the client side pool objects.
