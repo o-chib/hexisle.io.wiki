@@ -1,1 +1,3 @@
 The different client-side scenes are extended from the [Phaser3 Scene class](https://photonstorm.github.io/phaser3-docs/Phaser.Scene.html) and use the [Phaser3 SceneManager](https://photonstorm.github.io/phaser3-docs/Phaser.Scenes.SceneManager.html) that is within the Phaser3 Game object created in the Main file to navigate between different scenes.
+
+This folder also holds some utility function classes and client-side UI classes.
