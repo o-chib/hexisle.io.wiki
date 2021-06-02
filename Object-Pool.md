@@ -1,0 +1,1 @@
+Contains the implemented class for client-side object pools using the iPoolObjects interface.
