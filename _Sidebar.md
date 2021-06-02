@@ -1,4 +1,6 @@
 [Home](https://github.com/o-chib/teamIO-project/wiki)
+- [Shared](https://github.com/o-chib/teamIO-project/wiki/Shared)
+    - [Constants](https://github.com/o-chib/teamIO-project/wiki/Constants)
 - [Client-Side](https://github.com/o-chib/teamIO-project/wiki/Client-Side)
     - [Client Objects](https://github.com/o-chib/teamIO-project/wiki/Client-Objects)
         - [Client Base](https://github.com/o-chib/teamIO-project/wiki/Client-Base)
@@ -53,5 +55,3 @@
         - [Wall](https://github.com/o-chib/teamIO-project/wiki/Wall)
         - [Boundary Wall](https://github.com/o-chib/teamIO-project/wiki/Boundary-Wall)
         - [Turret](https://github.com/o-chib/teamIO-project/wiki/Turret)
-- [Shared](https://github.com/o-chib/teamIO-project/wiki/Shared)
-    - [Constants](https://github.com/o-chib/teamIO-project/wiki/Constants)
