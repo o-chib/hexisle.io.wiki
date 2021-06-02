@@ -31,6 +31,7 @@
     - [Server](https://github.com/o-chib/teamIO-project/wiki/Server)
     - [Game](https://github.com/o-chib/teamIO-project/wiki/Game)
     - [Game Collection](https://github.com/o-chib/teamIO-project/wiki/Game-Collection)
+    - [Game Wrapper](https://github.com/o-chib/teamIO-project/wiki/Game-Wrapper)
     - [ID Generator](https://github.com/o-chib/teamIO-project/wiki/ID-Generator)
     - [Map Resources](https://github.com/o-chib/teamIO-project/wiki/Map-Resources)
     - [Passive Income](https://github.com/o-chib/teamIO-project/wiki/Passive-Income)
