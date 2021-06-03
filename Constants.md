@@ -7,44 +7,49 @@ Contains a set of constants that are used both client-side and server-side.
 * Includes COST, HP, INCOME, GAME_TIMING, RADIUS, RESOURCE, VOLUME, SPRITE_DEPTH, BUILDING, MESSAGE, TEAM, DIRECTION, QUADTREE.
 
 ### Constants:
-#### `MAP_WIDTH`: 10000,
+#### `MAP_WIDTH`: 10000
   The width of the game hex-tile map
-#### `MAP_HEIGHT`: 10000,
+#### `MAP_HEIGHT`: 10000
   The height of the game hex-tile map
-#### `TEAM_COUNT`: 2,
-  The number of teams in a match of the game. Many systems of the game were designed to be flexible and support different number of teams, but currently some systems only support two teams, so additional work will be necessary if you wish to change this.
-#### `MAX_PLAYERS`: 50,
+#### `MAX_PLAYERS`: 50
+  The maximum number of players that can be in a game at the same time,
+#### MAX_NAME_LENGTH: 15
+
+#### `COST`
+  Section containing the various costs for building structures.
+##### `WALL`: 5
+##### `TURRET`: 10
+##### `BUILDING_REFUND_MULTIPLIER`: 0.5
+  The percent of the cost to build a structure that a player is given back when they deconstruct the structure.
+
+#### `HP`:
+  Section containing the various starting Health Points for different entities.
+##### `PLAYER`: 100
+##### `BASE`: 1000
+##### `WALL`: 200
+##### `TURRET`: 150
+
+#### `GAME_TIMING`:
+  Section containing various constants used for determining various timings. Measured in ms
+##### `UPDATE_RATE`: 1000 / 60
+  How often the server-side game runs its update loop, updating and sending out its game state.
+##### `TIME_LIMIT`: 15 * (60 * 1000)
+  How long a game round will last.
+##### `END_SCREEN`: 5 * 1000
+  How long the Game Over screen will last before it returns to the Main Menu
+
+#### `RADIUS`:
+  Section containing the sizes of hit-boxes (actually hit-circles) used for collisions. All hit-boxes are circles defined by their radius.
+##### `HEX`: 75
+  The radius of a single hexagonal tile. 
+##### `RESOURCE`: 15
+  The radius of a single resource on the map.
+##### `TERRITORY`: 500
+  The size of an entire hexagonal chunk of territory (camp/base and its surrounding tiles).
+##### `VIEW`: 1500
+  The view radius of the player. Approximately 1.5x the size of a 1080p screen.
+##### `CAMP_HEXES`: 4,
   
-#### RANDOM_LOOP_LIMIT: 10,
-#### MAX_NAME_LENGTH: 15,
-
-#### COST
-##### WALL: 5,
-##### TURRET: 10,
-##### BUILDING_REFUND_MULTIPLIER: 0.5,
-
-#### HP:
-##### PLAYER: 100,
-##### BASE: 1000,
-##### WALL: 200,
-##### TURRET: 150,
-
-#### INCOME:
-##### UPDATE_RATE: 5 * 1000,
-##### INCOME_PER_CAMP: 1,
-
-#### GAME_TIMING: {
-##### UPDATE_RATE: 1000 / 60,
-##### CHECK_END: 1000 / 60,
-##### END_SCREEN: 5 * 1000,
-##### TIME_LIMIT: 15 * (60 * 1000),
-
-#### RADIUS:
-##### HEX: 75,
-##### RESOURCE: 15,
-##### TERRITORY: 500,
-##### VIEW: 1500,
-##### CAMP_HEXES: 4,
 ##### PLAYER: 50,
 ##### BULLET: 15,
 ##### WALL: 75 * 0.75,
@@ -55,6 +60,7 @@ Contains a set of constants that are used both client-side and server-side.
 
 #### RESOURCE: {
 
+
 ##### UPDATE_RATE: 1 * 1000,
 ##### INITIAL_RESOURCES: 50,
 ##### MAX_RESOURCES: 150,
@@ -62,6 +68,8 @@ Contains a set of constants that are used both client-side and server-side.
 ##### SPAWN_ATTMEPTS_PER_RESOURCE: 5,
 ##### RESOURCE_ID: [0, 1, 2],
 ##### RESOURCE_RARITY: [0.6, 0.3, 0.1],
+##### `RANDOM_LOOP_LIMIT`: 10,
+  The maximum number of times the server will try to find a place to spawn a new resource before moving on.
 
 ##### RESOURCE_NAME: {
 ###### 0: 'SMALL',
@@ -72,6 +80,10 @@ Contains a set of constants that are used both client-side and server-side.
 ###### SMALL: 1,
 ###### MEDIUM: 2,
 ###### LARGE: 5,
+
+#### INCOME:
+##### UPDATE_RATE: 5 * 1000,
+##### INCOME_PER_CAMP: 1,
 
 ##### VOLUME:
 ###### BG_MUSIC: 0.03,
@@ -119,6 +131,9 @@ Contains a set of constants that are used both client-side and server-side.
 ###### INITIALIZE: 'INITIALIZE',
 ###### UPDATE_NAME: 'NEW NAME',
 
+
+#### `TEAM_COUNT`: 2,
+  The number of teams in a match of the game. Many systems of the game were designed to be flexible and support different number of teams, but currently some systems only support two teams, so additional work will be necessary if you wish to change this.
 	TEAM: {
 ###### NONE: -1,
 ###### RED: 0,
