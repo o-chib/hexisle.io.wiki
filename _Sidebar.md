@@ -39,7 +39,7 @@
   - [Passive Income](https://github.com/o-chib/teamIO-project/wiki/Passive-Income)
   - [Collision Object Pool](https://github.com/o-chib/teamIO-project/wiki/Collision-Object-Pool)
   - [Collision](https://github.com/o-chib/teamIO-project/wiki/Collision)
-  - [Quadtree](https://github.com/o-chib/teamIO-project/wiki/Quadtree)
+  - [Collision Grid](https://github.com/o-chib/teamIO-project/wiki/Collision-Grid)
   - [Teams](https://github.com/o-chib/teamIO-project/wiki/Teams)
   - [Hextiles](https://github.com/o-chib/teamIO-project/wiki/Hextiles)
   - [GameObject](https://github.com/o-chib/teamIO-project/wiki/IndestructibleObj)
