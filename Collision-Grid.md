@@ -1,4 +1,4 @@
-quadtree.ts
+collisionGrid.ts
 
  - A static square grid of configurable size(in constants) that holds objects within each square/box and all that overlap any dividing lines.
  - Collision objects are placed into the grid boxes, each collision object containing the rectangular box bounds and a reference to the object it is holding (the player, bullet, etc.).
