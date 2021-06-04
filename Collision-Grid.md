@@ -2,6 +2,7 @@ collisionGrid.ts
 
  - A static square grid of configurable size(in constants) that holds objects within each square/box and all that overlap any dividing lines.
  - Collision objects are placed into the grid boxes, each collision object containing the rectangular box bounds and a reference to the object it is holding (the player, bullet, etc.).
+ - Collision objects are taken from a collision object pool to reduce garbage collection.
  - Grid boxes have only a list of collision objects that are placed in them, and are set to null if nothing is in them.
  - Inserting into a grid box:
      - The object's position is calculated from division to find the indice(s) of the box(es) that it collides with. If it is wholly contained in a box, it is place in it. If not, it's placed in a top level array that contains all objects that intersect grid boxes.
